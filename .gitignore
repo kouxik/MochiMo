@@ -1,0 +1,27 @@
+# Rust & Android build outputs
+/target
+/build
+/*.apk*
+/*.aab
+/*.idsig
+/java/app/mochimo/R.java
+
+# Signing keys & local secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+local.properties
+*.local
+.env
+.env.*
+
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+.idea/
+.vscode/

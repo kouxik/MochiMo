@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Latest Releases
+    url: https://github.com/kouxik/MochiMo/releases
+    about: Check if your issue is already fixed in the newest APK.
+  - name: Support Development
+    url: https://buymeacoffee.com/kouxik
+    about: Buy Kouxik a coffee to support MochiMo.

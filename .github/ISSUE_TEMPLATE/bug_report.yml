@@ -1,0 +1,57 @@
+name: Bug Report
+description: Report a crash, rendering glitch, or UI issue in MochiMo
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve MochiMo! Please avoid attaching private videos or personal details.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Import a 1080p clip
+        2. Select Twixtor 1-Tap
+        3. Tap Render
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MochiMo version
+      placeholder: "v1.4"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model & Android version
+      placeholder: "e.g., Pixel 7 · Android 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: abi
+    attributes:
+      label: CPU architecture
+      options:
+        - 64-bit (arm64-v8a)
+        - 32-bit (armeabi-v7a)
+        - Not sure
+  - type: input
+    id: settings
+    attributes:
+      label: Render settings used
+      placeholder: "e.g., Both · Remove Extreme · 1/8x · 240 fps · Ultra"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or error message
+      description: Optional — crop out any personal notifications/info first.

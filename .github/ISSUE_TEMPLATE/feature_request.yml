@@ -1,0 +1,22 @@
+name: Feature Request
+description: Suggest an improvement, preset, or UI enhancement for MochiMo
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why would it help?
+      description: Share how this improves anime edits, speed, or usability.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional — mention any workarounds or similar tools.
